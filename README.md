@@ -46,11 +46,7 @@
 
 ---
 
-## 📂 Repositories
 
-* **[blitzkrieg-vnit](https://github.com/blitzkrieg-vnit/blitzkrieg-vnit)** — Official website and profile repository.
-
----
 
 <div align="center">
   <sub>© Blitzkrieg — The Chess Club of VNIT, Nagpur</sub>
